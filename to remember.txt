@@ -1,0 +1,8 @@
+| Skill                     | How to Learn it Through Projects                          |
+| ------------------------- | --------------------------------------------------------- |
+| **Version Control (Git)** | Start using GitHub from your first project                |
+| **Testing**               | Add unit tests to each project                            |
+| **Docker**                | Package your web apps for deployment                      |
+| **CI/CD**                 | Use GitHub Actions to auto-deploy                         |
+| **Security**              | Implement login, validation, SQL injection protection     |
+| **Frontend Frameworks**   | Learn React/Vue and integrate with your Flask/Django apps |
